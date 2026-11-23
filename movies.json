@@ -128733,5 +128733,273 @@
     "video": false,
     "vote_average": 6.0,
     "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "original_language": "en",
+    "original_title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "popularity": 383.3057,
+    "poster_path": "/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg",
+    "release_date": "2026-11-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.788,
+    "vote_count": 266
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 1551025,
+    "title": "Guarding Stars",
+    "original_language": "en",
+    "original_title": "Guarding Stars",
+    "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
+    "popularity": 181.6675,
+    "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+    "release_date": "2026-11-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 105
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/9uMWGlxHR3bpyhzKQLYL83m5puq.jpg",
+    "genre_ids": [
+      16,
+      12
+    ],
+    "id": 1599184,
+    "title": "Battle Through the Heavens: The Battle of Two Emperors",
+    "original_language": "zh",
+    "original_title": "斗破苍穹剧场版：双帝之战",
+    "overview": "High above Canaan Academy, the Soul Clan and the Sky Mansion Alliance stand locked in a tense standoff over the legendary Ancient Emperor Tou She. Using the ancient jade, Hun Tiandi unseals the emperor's hidden cave, igniting a fierce battle for the ultimate opportunity to ascend to godhood. With the aid of the Nihility Devouring Flame, Hun Tiandi successfully claims the nascent Emperor Pill, while his rival, Xiao Yan, vanishes into the chaos, his fate unknown. Having absorbed the pill's power, Hun Tiandi ascends to the pinnacle rank of Dou Di and unleashes the Soul Clan's massive army to annihilate the Sky Mansion Alliance. Just as despair threatens to overwhelm the defenders, an ancient resonance awakens within the Xiao Clan's bloodline. Gu Yuan realizes that Xiao Yan is alive and undergoing his own breakthrough to become a Dou Di—becoming humanity's final hope.",
+    "popularity": 148.1282,
+    "poster_path": "/uEyFP5Z0IyQDLzzoOGRthambK7o.jpg",
+    "release_date": "2026-11-22",
+    "softcore": false,
+    "video": false,
+    "vote_average": 9.167,
+    "vote_count": 6
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      35,
+      12,
+      14
+    ],
+    "id": 1595124,
+    "title": "Steps",
+    "original_language": "en",
+    "original_title": "Steps",
+    "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+    "popularity": 99.4839,
+    "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+    "release_date": "2026-11-20",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.828,
+    "vote_count": 64
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/m4i6oWU1LoAkYVuV37L7UyI2tcy.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      53
+    ],
+    "id": 1568060,
+    "title": "Perfect Liars",
+    "original_language": "es",
+    "original_title": "Perfectos mentirosos",
+    "overview": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face.",
+    "popularity": 88.7474,
+    "poster_path": "/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+    "release_date": "2026-11-20",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.468,
+    "vote_count": 31
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+    "genre_ids": [
+      18,
+      36,
+      35
+    ],
+    "id": 1131943,
+    "title": "Madden",
+    "original_language": "en",
+    "original_title": "Madden",
+    "overview": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
+    "popularity": 79.4482,
+    "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+    "release_date": "2026-11-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 53
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/gJqVeWZF537IUfjHlA7apBAJBBR.jpg",
+    "genre_ids": [
+      80,
+      28,
+      53
+    ],
+    "id": 1384528,
+    "title": "O.M: Operation Mole",
+    "original_language": "ta",
+    "original_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+    "popularity": 42.3874,
+    "poster_path": "/vFnFLqXjf7RQfkNxrrys43BZKxJ.jpg",
+    "release_date": "2026-11-19",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.333,
+    "vote_count": 3
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 1400336,
+    "title": "Focker In-Law",
+    "original_language": "en",
+    "original_title": "Focker In-Law",
+    "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+    "popularity": 40.2611,
+    "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+    "release_date": "2026-11-21",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 3
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "id": 1561834,
+    "title": "Last Meal",
+    "original_language": "tr",
+    "original_title": "Son Yemek",
+    "overview": "The passionate love between pianist Sebahat and Bekir is cut short when he vanishes without a trace. Years later, when fate reunites them, they realize that neither time, distance, nor the life Sebahat has built could ever break their bond. Together, they embark on a journey that pushes the very limits of love, loyalty, and sacrifice because some loves are worth fighting for, no matter what.",
+    "popularity": 35.7739,
+    "poster_path": "/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg",
+    "release_date": "2026-11-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.909,
+    "vote_count": 11
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "id": 1458249,
+    "title": "Unbearable Christmas",
+    "original_language": "en",
+    "original_title": "Unbearable Christmas",
+    "overview": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
+    "popularity": 23.4979,
+    "poster_path": "/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
+    "release_date": "2026-11-20",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.5,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "id": 1299329,
+    "title": "Josephine",
+    "original_language": "en",
+    "original_title": "Josephine",
+    "overview": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+    "popularity": 18.2574,
+    "poster_path": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+    "release_date": "2026-11-19",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.5,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/erBbnB0x1WeE9zZHo9h2kJww5ZU.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "id": 1533928,
+    "title": "Bachelor Party D'eux",
+    "original_language": "ml",
+    "original_title": "ബാച്ച്‌ലർ Party D'eux",
+    "overview": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path.",
+    "popularity": 6.9617,
+    "poster_path": "/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
+    "release_date": "2026-11-19",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 1611767,
+    "title": "Clashing Through the Snow",
+    "original_language": "en",
+    "original_title": "Clashing Through the Snow",
+    "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+    "popularity": 5.612,
+    "poster_path": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+    "release_date": "2026-11-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 4
   }
 ]
