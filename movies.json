@@ -129001,5 +129001,314 @@
     "video": false,
     "vote_average": 7.2,
     "vote_count": 4
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "genre_ids": [
+      16,
+      12,
+      14,
+      10751,
+      35
+    ],
+    "id": 1538497,
+    "title": "Hexed",
+    "original_language": "en",
+    "original_title": "Hexed",
+    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "popularity": 100.5914,
+    "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "release_date": "2026-11-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 67
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1280115,
+    "title": "Way of the Warrior Kid",
+    "original_language": "en",
+    "original_title": "Way of the Warrior Kid",
+    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+    "popularity": 95.7545,
+    "poster_path": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+    "release_date": "2026-11-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.936,
+    "vote_count": 101
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1480665,
+    "title": "The Hunchback, Soul of Paris",
+    "original_language": "fr",
+    "original_title": "Quasimodo, l'âme de Paris",
+    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+    "popularity": 86.4326,
+    "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+    "release_date": "2026-11-27",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.623,
+    "vote_count": 73
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+    "genre_ids": [
+      53,
+      80
+    ],
+    "id": 1457866,
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "original_language": "en",
+    "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "popularity": 30.5429,
+    "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "release_date": "2026-11-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.7,
+    "vote_count": 27
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "id": 1690098,
+    "title": "Sidelined 3: End Game",
+    "original_language": "en",
+    "original_title": "Sidelined 3: End Game",
+    "overview": "USC quarterback Drayton Lahey lands in New York City as a Heisman hopeful, but it may turn out he’s not just there for football. Somewhere in the city is his former high school sweetheart, Dallas Bryan, who is building her new career, navigating her love life alongside Skyler, chasing her dreams, and not looking back. Now, in the city that never sleeps and with everything on the line, Drayton has one shot to prove he’s not just chasing a trophy, he’s chasing the one who got away.",
+    "popularity": 26.7477,
+    "poster_path": "/xuaDDayaFcxaqEqJEXVgznKinRp.jpg",
+    "release_date": "2026-11-26",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.875,
+    "vote_count": 4
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      10770,
+      35
+    ],
+    "id": 1715686,
+    "title": "Mickey's Home Alone",
+    "original_language": "en",
+    "original_title": "Mickey's Home Alone",
+    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "popularity": 15.5183,
+    "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+    "release_date": "2026-11-26",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.7,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      10751,
+      10770
+    ],
+    "id": 1594516,
+    "title": "Holiday Ever After: A Disney World Wish Come True",
+    "original_language": "en",
+    "original_title": "Holiday Ever After: A Disney World Wish Come True",
+    "overview": "Lindsey's family Christmas at Walt Disney World takes an unexpected turn when a disastrous first date becomes her next-door neighbor, gradually transforming their rivalry into romance.",
+    "popularity": 12.7381,
+    "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+    "release_date": "2026-11-28",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.8,
+    "vote_count": 3
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/uIq62I9VTGeOlZeCHZuLviyMScA.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 1599329,
+    "title": "All for Christmas",
+    "original_language": "en",
+    "original_title": "All for Christmas",
+    "overview": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she’s been missing. What she doesn’t know is that he’s Luke, the rugged renovator transforming her grandmother’s Christmas Eve venue — and the last guy she’d ever expect to fall for in real life.",
+    "popularity": 11.1219,
+    "poster_path": "/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+    "release_date": "2026-11-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.2,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+    "genre_ids": [
+      16,
+      12,
+      35,
+      10751,
+      14
+    ],
+    "id": 1817736,
+    "title": "Dasher",
+    "original_language": "en",
+    "original_title": "Dasher",
+    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "popularity": 10.0555,
+    "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "release_date": "2026-11-27",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1829270,
+    "title": "Chiara Ferragni: Front Facing",
+    "original_language": "it",
+    "original_title": "Chiara",
+    "overview": "Influencer Chiara Ferragni opens up for the first time on the charity scandal that rocked her career and sparked the end of her high-profile marriage.",
+    "popularity": 8.8903,
+    "poster_path": "/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+    "release_date": "2026-11-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.019,
+    "vote_count": 26
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1802703,
+    "title": "Rob Lowe: The Outsider",
+    "original_language": "en",
+    "original_title": "Rob Lowe: The Outsider",
+    "overview": "Traces Lowe's career from his breakout roles in “The Outsiders” and “St. Elmo’s Fire” to his Emmy-nominated performance on “The West Wing” and how he maintained his Hollywood career.",
+    "popularity": 8.6407,
+    "poster_path": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+    "release_date": "2026-11-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.556,
+    "vote_count": 9
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+    "genre_ids": [
+      99,
+      18
+    ],
+    "id": 1811599,
+    "title": "Tyson Fury",
+    "original_language": "en",
+    "original_title": "Tyson Fury",
+    "overview": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+    "popularity": 8.6298,
+    "poster_path": "/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+    "release_date": "2026-11-27",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+    "genre_ids": [
+      28,
+      18
+    ],
+    "id": 1741419,
+    "title": "WWE Survivor Series: WarGames 2026",
+    "original_language": "en",
+    "original_title": "WWE Survivor Series: WarGames 2026",
+    "overview": "The 2026 Survivor Series: WarGames was a professional wrestling premium live event produced by WWE. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. It was the second Survivor Series to be held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series.",
+    "popularity": 8.0464,
+    "poster_path": "/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+    "release_date": "2026-11-28",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 10
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+    "genre_ids": [
+      18,
+      36,
+      10749
+    ],
+    "id": 1461490,
+    "title": "Hershey",
+    "original_language": "en",
+    "original_title": "Hershey",
+    "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+    "popularity": 7.1867,
+    "poster_path": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+    "release_date": "2026-11-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.786,
+    "vote_count": 7
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751,
+      878
+    ],
+    "id": 1720486,
+    "title": "Lilo & Scratch",
+    "original_language": "en",
+    "original_title": "Lilo & Scratch",
+    "overview": "Stitch is tasked with looking after Scratch, a cat Lilo has found, but Scratch has more similarities with Stitch than meets the eye.",
+    "popularity": 6.7557,
+    "poster_path": "/fiKAxvuHInioQHGJU0fGDxc6hXR.jpg",
+    "release_date": "2026-11-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 6
   }
 ]
