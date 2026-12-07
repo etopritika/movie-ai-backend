@@ -143276,5 +143276,292 @@
     "video": false,
     "vote_average": 6.1,
     "vote_count": 847
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1301248,
+    "title": "Between 2 Families",
+    "original_language": "tr",
+    "original_title": "2 Aile Arasında",
+    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+    "popularity": 367.4944,
+    "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      28,
+      14
+    ],
+    "id": 1137888,
+    "title": "The Man with the Bag",
+    "original_language": "en",
+    "original_title": "The Man with the Bag",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+    "popularity": 212.1767,
+    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "release_date": "2026-12-02",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.521,
+    "vote_count": 233
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 1379537,
+    "title": "The Gallerist",
+    "original_language": "en",
+    "original_title": "The Gallerist",
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "popularity": 91.8681,
+    "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.389,
+    "vote_count": 63
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      14
+    ],
+    "id": 1588626,
+    "title": "In a Holidaze",
+    "original_language": "en",
+    "original_title": "In a Holidaze",
+    "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+    "popularity": 60.6559,
+    "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+    "release_date": "2026-12-02",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 77
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "id": 1519780,
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "original_language": "en",
+    "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "popularity": 27.1045,
+    "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 9
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      12
+    ],
+    "id": 1395627,
+    "title": "Vrushakarma",
+    "original_language": "te",
+    "original_title": "వృషకర్మ",
+    "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+    "popularity": 24.4266,
+    "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.333,
+    "vote_count": 3
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "id": 1591961,
+    "title": "My Crazy Feminist Girlfriend",
+    "original_language": "ja",
+    "original_title": "僕の狂ったフェミ彼女",
+    "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+    "popularity": 22.8517,
+    "poster_path": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.542,
+    "vote_count": 12
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/5Hi7bdFmHpUzBoE652Eq1URs7ht.jpg",
+    "genre_ids": [
+      12,
+      18,
+      10749
+    ],
+    "id": 1732866,
+    "title": "3726 MDPL",
+    "original_language": "id",
+    "original_title": "3726 MDPL",
+    "overview": "For four years, Rangga only dared to greet Andini through a phone screen. Mount Rinjani and its 3,726-meter peak become witnesses to his courage as he finally confesses the sincerity of his feelings. Andini welcomes his love, but behind her smile, doubt lingers. Bintang, the ex-boyfriend who once caused her deepest heartbreak, returns with regret, a changed attitude, and a declaration of love that is just as sincere. Along a climbing trail that tests both body and mind, Andini faces the biggest question of her life: move forward with someone new, or turn back to resolve the unfinished memories of the past?",
+    "popularity": 16.2621,
+    "poster_path": "/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+    "genre_ids": [
+      35,
+      10751,
+      10402
+    ],
+    "id": 1801852,
+    "title": "Fraggle Rock: A Holiday Gift",
+    "original_language": "en",
+    "original_title": "Fraggle Rock: A Holiday Gift",
+    "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+    "popularity": 14.2802,
+    "poster_path": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.3,
+    "vote_count": 3
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/lC2rOfqGGFhPHSQ4xrsGd14CajZ.jpg",
+    "genre_ids": [
+      28,
+      18,
+      36
+    ],
+    "id": 1475768,
+    "title": "Maatrubhumi:  May War Rest in Peace",
+    "original_language": "hi",
+    "original_title": "मातृभूमि",
+    "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
+    "popularity": 11.555,
+    "poster_path": "/si4RdbdCGZSy39N2EzN8dabszim.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+    "genre_ids": [
+      35,
+      16
+    ],
+    "id": 1827764,
+    "title": "Family Guy The Peter Clause",
+    "original_language": "en",
+    "original_title": "Family Guy The Peter Clause",
+    "overview": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
+    "popularity": 9.2254,
+    "poster_path": "/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+    "release_date": "2026-11-30",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 7
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+    "genre_ids": [
+      27,
+      35
+    ],
+    "id": 1629109,
+    "title": "Unholy Night",
+    "original_language": "en",
+    "original_title": "Unholy Night",
+    "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+    "popularity": 9.1393,
+    "poster_path": "/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+    "release_date": "2026-12-03",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.667,
+    "vote_count": 6
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "id": 1337187,
+    "title": "The Designer",
+    "original_language": "en",
+    "original_title": "The Designer",
+    "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
+    "popularity": 8.7757,
+    "poster_path": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+    "genre_ids": [
+      99,
+      80
+    ],
+    "id": 1824685,
+    "title": "Who Killed the Banker's Widow?",
+    "original_language": "es",
+    "original_title": "¿Quién mató a la viuda del banquero?",
+    "overview": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
+    "popularity": 8.3551,
+    "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+    "release_date": "2026-12-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.917,
+    "vote_count": 6
   }
 ]
