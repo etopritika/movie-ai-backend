@@ -143563,5 +143563,287 @@
     "video": false,
     "vote_average": 5.917,
     "vote_count": 6
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1584720,
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "original_language": "tr",
+    "original_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+    "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+    "popularity": 970.8714,
+    "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.143,
+    "vote_count": 14
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "original_language": "en",
+    "original_title": "Avengers: Doomsday",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "popularity": 771.7777,
+    "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.9,
+    "vote_count": 42
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "original_language": "en",
+    "original_title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "popularity": 444.4001,
+    "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 38
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1515392,
+    "title": "Bad Day",
+    "original_language": "en",
+    "original_title": "Bad Day",
+    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "popularity": 186.7734,
+    "poster_path": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 122
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      80
+    ],
+    "id": 1623160,
+    "title": "Proxies",
+    "original_language": "es",
+    "original_title": "En nombre de otro",
+    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    "popularity": 113.1369,
+    "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 120
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 1625106,
+    "title": "Permafrost",
+    "original_language": "sv",
+    "original_title": "Permafrost",
+    "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+    "popularity": 51.5278,
+    "poster_path": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "release_date": "2026-12-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.632,
+    "vote_count": 34
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "genre_ids": [
+      16,
+      28,
+      12
+    ],
+    "id": 1389765,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "original_language": "en",
+    "original_title": "Batman: Knightfall Part 2: Knightquest",
+    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "popularity": 54.0965,
+    "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.281,
+    "vote_count": 16
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 1532610,
+    "title": "INK",
+    "original_language": "en",
+    "original_title": "INK",
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "popularity": 23.4139,
+    "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "release_date": "2026-12-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.1,
+    "vote_count": 11
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "genre_ids": [
+      10402
+    ],
+    "id": 1841136,
+    "title": "the eternal sunshine tour",
+    "original_language": "en",
+    "original_title": "the eternal sunshine tour",
+    "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+    "popularity": 17.597,
+    "poster_path": "/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+    "release_date": "2026-12-12",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.5,
+    "vote_count": 10
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      18
+    ],
+    "id": 1391239,
+    "title": "The Debut",
+    "original_language": "en",
+    "original_title": "The Debut",
+    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "popularity": 15.5916,
+    "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+    "release_date": "2026-12-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 10
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+    "genre_ids": [
+      36,
+      18,
+      35
+    ],
+    "id": 1492198,
+    "title": "Artificial",
+    "original_language": "en",
+    "original_title": "Artificial",
+    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+    "popularity": 10.4369,
+    "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.0,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+    "genre_ids": [
+      10749,
+      16,
+      10751
+    ],
+    "id": 1866031,
+    "title": "Sing: Holiday Dance-Off",
+    "original_language": "en",
+    "original_title": "Sing: Holiday Dance-Off",
+    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+    "popularity": 9.7335,
+    "poster_path": "/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+    "release_date": "2026-12-09",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.545,
+    "vote_count": 11
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1421967,
+    "title": "Violette",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs",
+    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+    "popularity": 7.707,
+    "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+    "release_date": "2026-12-09",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 45
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+    "genre_ids": [
+      99,
+      10402
+    ],
+    "id": 1842604,
+    "title": "the eternal sunshine diaries: the making of the tour",
+    "original_language": "en",
+    "original_title": "the eternal sunshine diaries: the making of the tour",
+    "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+    "popularity": 5.7504,
+    "poster_path": "/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+    "release_date": "2026-12-11",
+    "softcore": false,
+    "video": false,
+    "vote_average": 9.4,
+    "vote_count": 5
   }
 ]
