@@ -143845,5 +143845,180 @@
     "video": false,
     "vote_average": 9.4,
     "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1559982,
+    "title": "Give Me Some Sugah",
+    "original_language": "en",
+    "original_title": "Give Me Some Sugah",
+    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+    "popularity": 44.7745,
+    "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "release_date": "2026-12-16",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.738,
+    "vote_count": 42
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 1620662,
+    "title": "The Champs",
+    "original_language": "it",
+    "original_title": "Campioni",
+    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+    "popularity": 23.7975,
+    "poster_path": "/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+    "release_date": "2026-12-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 21
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1859842,
+    "title": "Gary Gulman: Grandiloquent",
+    "original_language": "en",
+    "original_title": "Gary Gulman: Grandiloquent",
+    "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+    "popularity": 11.6691,
+    "poster_path": "/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+    "release_date": "2026-12-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1822888,
+    "title": "The Chosen: The Three Kings",
+    "original_language": "en",
+    "original_title": "The Chosen: The Three Kings",
+    "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+    "popularity": 16.4545,
+    "poster_path": "/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "release_date": "2026-12-14",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 4
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1831555,
+    "title": "A Deadly Affair: The Pamela Smart Story",
+    "original_language": "en",
+    "original_title": "A Deadly Affair: The Pamela Smart Story",
+    "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+    "popularity": 11.3644,
+    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "release_date": "2026-12-16",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.545,
+    "vote_count": 11
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+    "genre_ids": [
+      9648,
+      53
+    ],
+    "id": 1393964,
+    "title": "After the Silence",
+    "original_language": "en",
+    "original_title": "After the Silence",
+    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+    "popularity": 8.6451,
+    "poster_path": "/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+    "release_date": "2026-12-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.7,
+    "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1760714,
+    "title": "The Faithful Gathering",
+    "original_language": "pt",
+    "original_title": "Os Crentes",
+    "overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+    "popularity": 6.2336,
+    "poster_path": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+    "release_date": "2026-12-16",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.25,
+    "vote_count": 4
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1630464,
+    "title": "Clarissa",
+    "original_language": "en",
+    "original_title": "Clarissa",
+    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+    "popularity": 5.9135,
+    "poster_path": "/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+    "release_date": "2026-12-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+    "genre_ids": [
+      18,
+      53,
+      9648
+    ],
+    "id": 1692422,
+    "title": "Rain Catcher",
+    "original_language": "en",
+    "original_title": "Rain Catcher",
+    "overview": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+    "popularity": 10.6862,
+    "poster_path": "/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+    "release_date": "2026-12-18",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 5
   }
 ]
