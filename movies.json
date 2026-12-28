@@ -144020,5 +144020,249 @@
     "video": false,
     "vote_average": 6.8,
     "vote_count": 5
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1145110,
+    "title": "King",
+    "original_language": "hi",
+    "original_title": "किंग",
+    "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+    "popularity": 192.9239,
+    "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "release_date": "2026-12-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 19
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+    "genre_ids": [
+      12,
+      35,
+      14,
+      28
+    ],
+    "id": 1260649,
+    "title": "Jumanji: Open World",
+    "original_language": "en",
+    "original_title": "Jumanji: Open World",
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "popularity": 190.3464,
+    "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+    "release_date": "2026-12-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.779,
+    "vote_count": 95
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 1421903,
+    "title": "Werwulf",
+    "original_language": "en",
+    "original_title": "Werwulf",
+    "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+    "popularity": 101.8082,
+    "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "release_date": "2026-12-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.6,
+    "vote_count": 39
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "id": 1579433,
+    "title": "Mission: Cross 2",
+    "original_language": "ko",
+    "original_title": "크로스 2",
+    "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+    "popularity": 59.7775,
+    "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "release_date": "2026-12-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.105,
+    "vote_count": 19
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+    "genre_ids": [
+      14,
+      10749,
+      18
+    ],
+    "id": 1318314,
+    "title": "Irandu Vaanam",
+    "original_language": "ta",
+    "original_title": "இரண்டு வானம்",
+    "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+    "popularity": 57.3343,
+    "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+    "release_date": "2026-12-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 10.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "genre_ids": [
+      12,
+      16,
+      35,
+      10751,
+      878
+    ],
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "original_language": "en",
+    "original_title": "The Angry Birds Movie 3",
+    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "popularity": 50.8895,
+    "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "release_date": "2026-12-23",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 11
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+    "genre_ids": [
+      18
+    ],
+    "id": 1372443,
+    "title": "Mr. Irrelevant",
+    "original_language": "en",
+    "original_title": "Mr. Irrelevant",
+    "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+    "popularity": 28.2441,
+    "poster_path": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+    "release_date": "2026-12-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 4
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
+    "genre_ids": [
+      18,
+      53,
+      35,
+      80,
+      28
+    ],
+    "id": 1504729,
+    "title": "Athimanoharam",
+    "original_language": "ml",
+    "original_title": "അതിമനോഹരം",
+    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "popularity": 15.2108,
+    "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+    "release_date": "2026-12-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "id": 1395907,
+    "title": "Adhure Hum Adhure Tum",
+    "original_language": "hi",
+    "original_title": "अधूरे हम अधूरे तुम",
+    "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+    "popularity": 14.2971,
+    "poster_path": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+    "release_date": "2026-12-24",
+    "softcore": false,
+    "video": false,
+    "vote_average": 10.0,
+    "vote_count": 2
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/eQpylC8lxR9SRUcW053DrS42T3X.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1843733,
+    "title": "The Trust",
+    "original_language": "en",
+    "original_title": "The Trust",
+    "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+    "popularity": 10.0309,
+    "poster_path": "/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+    "release_date": "2026-12-26",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 1
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
+    "genre_ids": [
+      35
+    ],
+    "id": 1493004,
+    "title": "Welcome Back to the South",
+    "original_language": "it",
+    "original_title": "Bentornati al Sud",
+    "overview": "Alberto has finally retired and dreams of a new life by the sea in Liguria, filled with relaxation and the pursuit of his personal passions. Meanwhile, as he tries to adjust to his new daily routine, his friend Mattia—living in Castellabate—has to contend with losing a promotion to an AI-powered robot, all while managing a far-from-simple family situation. Seeking help, Mattia calls Alberto back to the South and draws him into an ambitious venture: transforming an old local property into a B&B.",
+    "popularity": 7.2893,
+    "poster_path": "/ke6Hc1yMzZ45P8mZ73DmatJGJpY.jpg",
+    "release_date": "2026-12-25",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.591,
+    "vote_count": 22
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/eEHzyly6Vzl82KOWr0IMK96QvvQ.jpg",
+    "genre_ids": [
+      99
+    ],
+    "id": 1827575,
+    "title": "Untold: One Giant Upset",
+    "original_language": "en",
+    "original_title": "Untold: One Giant Upset",
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "popularity": 7.1451,
+    "poster_path": "/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
+    "release_date": "2026-12-21",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 3
   }
 ]
